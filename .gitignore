@@ -1,0 +1,10 @@
+.venv/
+.minion_runs/
+.minion_worktrees/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.DS_Store
+sample_repo/
