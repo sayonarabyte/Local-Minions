@@ -1,6 +1,6 @@
 # Local Minions
 
-A local, one-shot coding agent orchestrator inspired by Stripe's Minions architecture—powered by Google's Gemini API, deterministic Blueprints, `git worktree`, and ephemeral `--network=none` Docker containers.
+A local, one-shot coding agent orchestrator inspired by Stripe's Minions architecture powered by Google's Gemini API, and Docker containers.
 
 ## Architecture
 
